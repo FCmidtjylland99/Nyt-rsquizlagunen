@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html lang="da"><head><meta content="Made with AI" name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure"/><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Nytårsquiz nr. 1</title><style>
+:root{color-scheme:dark;--bg:#081d17;--panel:#102b23;--gold:#e6b842;--cream:#fff3d6;--green:#205543}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#1c4536,#081d17 75%);color:var(--cream);font-family:system-ui,Arial,sans-serif}.wrap{max-width:1450px;margin:auto;padding:16px}header{text-align:center;padding:12px}h1{color:var(--gold);letter-spacing:.09em;font-size:clamp(25px,4vw,48px);margin:8px}p{margin:8px}.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:18px}.cat{background:#13362b;color:var(--gold);font-weight:800;text-align:center;padding:18px 5px;min-height:85px;display:grid;place-items:center;font-size:clamp(12px,1.7vw,22px);text-transform:uppercase;letter-spacing:.07em}.tile{border:1px solid #a7822b;background:linear-gradient(150deg,#1a4636,#102c24);color:var(--gold);font-size:clamp(20px,3.4vw,42px);font-weight:900;min-height:clamp(65px,12vh,125px);cursor:pointer}.tile:hover:not(:disabled),button:focus-visible{outline:3px solid #ffe6a3;outline-offset:2px}.tile:disabled{background:#0b201a;color:#61796b;border-color:#315043;cursor:default}.scores{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:16px 0}.team{background:var(--panel);border:1px solid #866a2c;padding:12px;border-radius:8px;display:flex;align-items:center;gap:8px}.team input{background:transparent;border:0;border-bottom:1px solid #987c3c;color:white;font:inherit;width:105px}.score{font-weight:900;color:var(--gold);min-width:52px;text-align:center}.btn{background:#194c3a;border:1px solid var(--gold);color:var(--gold);font-weight:700;padding:10px 14px;cursor:pointer;border-radius:4px}.btn:hover{background:#28644e}.danger{border-color:#b78576;color:#ffd1c6}dialog{background:#0e261e;color:var(--cream);border:2px solid var(--gold);border-radius:12px;width:min(920px,96vw);max-height:95dvh;padding:clamp(15px,3vw,32px);box-shadow:0 0 0 100vmax #000b}dialog::backdrop{background:#000b}.modalhead{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--gold)}.question{font-size:clamp(24px,4vw,42px);font-weight:750;line-height:1.25;margin:30px 0}.answer{background:#173e2f;border-left:4px solid var(--gold);padding:18px;margin:14px 0;font-size:clamp(21px,3vw,34px);font-weight:700}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.hint{opacity:.8;font-size:14px}.footer{text-align:center;opacity:.7;font-size:13px;margin:20px}button{font:inherit}@media(max-width:650px){.board{gap:3px}.cat{min-height:65px;padding:6px 2px;word-break:break-word}.tile{min-height:65px}.wrap{padding:7px}.team{padding:6px}.team input{width:75px}}
+.media{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start;margin:12px 0}.media #video{aspect-ratio:16/9;background:#071811;border:1px solid #947329;display:grid;place-items:center;color:#d9cba2;text-align:center;padding:8px}.media iframe{width:100%;height:100%;border:0}.media-tools{display:flex;flex-direction:column;gap:10px;font-size:14px}.media-tools a{color:#ffe096}.media-tools input{width:100%;min-width:0;background:#092119;color:white;border:1px solid #b89a55;padding:9px}.inputrow{display:flex;gap:6px}.media-tools label{font-size:13px;color:#e8d8b2}@media(max-width:720px){.media{grid-template-columns:1fr}.media-tools{gap:6px}.question{margin:12px 0}}
+
+/* Kompakt spørgsmålsvisning til storskærm: spørgsmål og video side om side. */
+@media (min-width: 760px) {
+  #modal[open] {display:grid;grid-template-columns:minmax(0, 42fr) minmax(0, 58fr);grid-template-areas:"head head" "question video" "answer video" "actions actions" "hint hint";gap:clamp(5px,1vh,12px);align-content:center;align-items:start;width:min(1480px,98vw);max-height:96dvh;padding:clamp(10px,1.5vh,20px);overflow-y:auto}
+  #modal .modalhead {grid-area:head}
+  #modal .question {grid-area:question;font-size:clamp(20px,2.4vw,35px);line-height:1.18;margin:4px 0;overflow-wrap:anywhere}
+  #modal .media {grid-area:video;margin:0;min-width:0;align-self:center}
+  #modal .media #video {width:100%;max-height:53dvh;padding:0;overflow:hidden}
+  #modal .answer {grid-area:answer;font-size:clamp(18px,2vw,28px);line-height:1.2;margin:4px 0;padding:clamp(8px,1.2vh,14px)}
+  #modal .actions {grid-area:actions;margin-top:3px;gap:6px}
+  #modal .actions .btn {padding:8px 12px;font-size:clamp(13px,1.2vw,17px)}
+  #modal .hint {grid-area:hint;margin:0;font-size:12px}
+}
+@media (min-width:760px) and (max-height:720px) {
+  #modal[open] {gap:4px;padding:8px 12px}
+  #modal .media #video {max-height:44dvh}
+  #modal .question {font-size:clamp(18px,2vw,27px)}
+  #modal .answer {font-size:clamp(16px,1.7vw,23px)}
+  #modal .hint {display:none}
+}
+
+/* Storskærm: hele spillepladen og holdene inden for skærmens højde */
+.team-area{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;min-height:0}
+.team-area .scores{margin:0;gap:6px;max-width:100%;}
+.team-area .team{padding:5px 8px;gap:7px}
+.team-area .team input{width:clamp(65px,8vw,112px)}
+.remove-team{background:transparent;color:#ffb3a7;border:1px solid #a36b60;border-radius:4px;font-size:19px;line-height:1;cursor:pointer;padding:3px 7px}
+.remove-team:hover{background:#65322c;color:white}
+.add-team{padding:7px 11px;font-size:14px;white-space:nowrap}
+@media (min-width:760px) and (min-height:520px){
+ html,body{height:100%;overflow:hidden}
+ .wrap{height:100dvh;max-width:none;display:grid;grid-template-rows:auto auto auto minmax(0,1fr);gap:clamp(4px,.65vh,9px);padding:clamp(5px,1vh,12px);overflow:hidden}
+ header{padding:0}header h1{font-size:clamp(23px,3.5vh,42px);margin:0}header p{font-size:clamp(12px,1.7vh,18px);margin:0}
+ .top{font-size:clamp(12px,1.7vh,18px)}.top .btn{padding:5px 10px;font-size:clamp(12px,1.6vh,16px)}
+ .board{margin:0;min-height:0;display:grid;grid-template-rows:minmax(0,1.05fr) repeat(4,minmax(0,1fr));gap:clamp(3px,.6vh,8px)}
+ .cat{min-height:0;padding:4px;font-size:clamp(12px,2.1vh,24px);line-height:1.1}
+ .tile{min-height:0;font-size:clamp(19px,4vh,43px)}
+ .footer{display:none}
+ .team-area .team{padding:3px 8px;font-size:clamp(12px,1.7vh,17px)}
+}
+@media (max-width:759px){.team-area{margin:10px 0}.remove-team{padding:5px 8px}}
+
+.holiday-panel{display:flex!important;flex-direction:column;gap:8px;align-items:center;justify-content:center;min-height:240px;background:radial-gradient(circle at center,#245b42,#081d17)!important;color:#f3d487!important;font-weight:900;font-size:clamp(25px,4vw,55px);letter-spacing:.12em;text-align:center}
+.holiday-panel .holiday-symbol{font-size:clamp(55px,10vw,125px);line-height:1;color:#f4c95d;text-shadow:0 0 25px #f6d77877}
+.holiday-panel small{font-size:clamp(12px,1.3vw,18px);font-weight:500;letter-spacing:.02em;color:#fff3d6}
+.question,.answer{white-space:pre-line;line-height:1.6}
+.board .cat{font-size:clamp(11px,1.3vw,20px);overflow-wrap:anywhere}
+@media(max-width:680px){.board{gap:3px}.board .tile{font-size:clamp(12px,3vw,20px)}}
+
+:root{--bg:#08192c;--panel:#12283f;--gold:#f1c85c;--cream:#f5f6ff;--green:#1a4566}body{background:radial-gradient(circle at top,#173d67,#071426 75%)}.cat{background:#163a5a}.tile{background:linear-gradient(150deg,#1a466c,#10263e)}.tile:disabled{background:#0b2032}.holiday-panel{background:radial-gradient(circle at center,#24547a,#08172d)!important}.cat-main{font-size:clamp(11px,1.3vw,20px)}.cat-per{display:none}#category-art{display:none}#video{border-radius:10px}#modal .media{min-width:0}
+#video.video-panel{overflow:hidden!important;border-radius:8px}.video-mask{position:absolute;left:0;right:0;top:0;height:17%;background:linear-gradient(180deg,#071728 0%,#071728 75%,rgba(7,23,40,.85) 100%);pointer-events:auto;z-index:2}#modal .media #video{max-height:53dvh}#modal .media #video iframe{max-height:53dvh}
+/* Nytårsquiz: hver kategori bliver i sin egen kolonne uden overlap. */
+.board{grid-template-columns:repeat(4,minmax(0,1fr));min-width:0}
+.board>.cat{box-sizing:border-box;min-width:0;max-width:100%;width:100%;min-height:0;padding:6px 4px;display:flex;align-items:center;justify-content:center;overflow:hidden;text-align:center;text-wrap:balance;white-space:normal;overflow-wrap:break-word;word-break:normal;hyphens:none;line-height:1.13;font-size:clamp(10px,1.05vw,17px);letter-spacing:0.015em}
+@media (min-width:760px) and (min-height:520px){.board>.cat{min-height:0;font-size:clamp(10px,1.35vh,17px);padding:3px 5px}}
+@media (max-width:759px){.board>.cat{font-size:clamp(8px,1.7vw,13px);padding:5px 2px;letter-spacing:0;line-height:1.08}}
+@media (max-width:420px){.board>.cat{font-size:8px;overflow-wrap:anywhere}}
+
+.board{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+</style><style>
+#category-art{display:none;width:min(100%,260px);height:220px;object-fit:cover;object-position:center 38%;border:2px solid #cda44e;border-radius:14px;margin:12px auto;box-shadow:0 8px 25px #0005}
+#category-art.visible{display:block}
+
+.board{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+</style><style>
+.board .cat{overflow-wrap:normal;word-break:normal;hyphens:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;padding:5px 2px;font-size:clamp(11px,1.4vw,19px);line-height:1.1}
+.cat-main{display:block;white-space:normal;overflow-wrap:normal;word-break:keep-all;hyphens:none}
+.cat-per{display:block;white-space:nowrap;color:#ffe3a1;font-size:.95em}
+@media(max-width:720px){.board .cat{font-size:clamp(10px,1.8vw,14px);padding:3px 1px}}
+#video[hidden]{display:none!important}#listen-help{margin:12px 0;padding:12px 18px}
+.board{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+</style><style>
+/* Keep the return controls visible while the question, video and scoring scroll. */
+#modal[open]{overflow-y:auto;overscroll-behavior:contain;}
+#modal .modalhead{position:sticky;top:0;z-index:100;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:8px;background:#0e261e;border-bottom:2px solid #e6b842;padding:10px 4px;margin:-6px -4px 8px;box-shadow:0 5px 12px #0008;}
+#modal .modalhead #category{margin-right:auto;min-width:0;}
+#modal #cancel-question{flex:0 0 auto;white-space:nowrap;background:#f1c85c;color:#091b27;border:2px solid #fff0b0;font-weight:900;}
+#modal #close{flex:0 0 auto;white-space:nowrap;}
+@media(min-width:760px){#modal[open]{align-content:start!important;}#modal .modalhead{align-self:start;}}
+@media(max-width:520px){#modal .modalhead{gap:5px;}#modal .modalhead #category{width:100%;}#modal .modalhead .btn{padding:8px 10px;}}
+
+.board{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+</style><style>
+/* Question view: controls and scoring always visible without scrolling on desktop/projector. */
+@media (min-width:760px){
+ #modal[open]{position:fixed;inset:1vh 1vw;margin:auto;width:98vw;max-width:1600px;height:98dvh;max-height:98dvh;overflow:hidden!important;display:grid!important;grid-template-columns:minmax(0,43fr) minmax(0,57fr);grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:"head head" "left video" "actions actions";align-content:stretch!important;gap:clamp(4px,.8vh,10px);padding:clamp(7px,1.1vh,14px)}
+ #modal .modalhead{grid-area:head;position:relative;top:auto;min-height:0;margin:0;padding:4px 6px;flex-wrap:nowrap}
+ #modal .question{grid-area:left;align-self:start;margin:0;font-size:clamp(17px,2.1vw,31px);line-height:1.18;max-height:42%;overflow:hidden}
+ #modal .answer{grid-area:left;align-self:end;margin:0 0 3px;padding:8px 10px;font-size:clamp(16px,1.7vw,25px);line-height:1.15;max-height:46%;overflow:hidden}
+ #modal .media{grid-area:video;align-self:start;min-height:0;max-height:100%;display:flex;flex-direction:column;align-items:stretch;gap:4px;overflow:hidden}
+ #modal #listen-help{margin:2px 0;padding:6px 9px;font-size:clamp(12px,1.3vw,16px)}
+ #modal .media #video{max-height:min(48dvh,100%)!important;min-height:0!important;aspect-ratio:16/9}
+ #modal .media #video iframe{max-height:48dvh!important}
+ #modal #sound-toggle{margin:3px auto!important;padding:6px 14px!important;font-size:14px!important}
+ #modal .actions{grid-area:actions;align-self:end;display:flex;flex-direction:column;gap:4px;margin:0;padding:5px 0 0;border-top:1px solid #a7822b;max-height:30dvh;overflow:hidden}
+ #modal #award{display:flex;flex-wrap:wrap;gap:5px 9px;align-items:center;min-height:0}
+ #modal #award>div{margin:0!important;padding:0!important}
+ #modal #award>div:first-child{flex-basis:100%;font-size:clamp(12px,1.4vh,15px);margin:0!important}
+ #modal #award>div:not(:first-child){display:flex!important;align-items:center;gap:5px!important;border:1px solid #416a59;border-radius:6px;padding:3px 6px!important}
+ #modal #award strong{min-width:0!important;font-size:clamp(12px,1.4vh,15px)}
+ #modal #award .btn,#modal .actions>.btn{padding:5px 9px!important;font-size:clamp(12px,1.5vh,16px)!important}
+ #modal .hint{display:none!important}
+}
+@media (min-width:760px) and (max-height:620px){
+ #modal .question{font-size:clamp(16px,2vw,25px)}
+ #modal .answer{font-size:clamp(14px,1.6vw,21px)}
+ #modal .media #video{max-height:39dvh!important}
+ #modal .media #video iframe{max-height:39dvh!important}
+ #modal .actions{max-height:34dvh}
+}
+</style></head><body><div hidden="" id="quiz-error" role="alert" style="background:#8b1d1d;color:white;padding:16px"></div><div class="wrap"><header><h1>NYTÅRSQUIZ NR. 1</h1><p>5 kategorier · 25 nytårssange · Fulde point uden hjælp, halve point efter lytning</p></header><div class="top"><div><span id="progress">0 af 20 spørgsmål brugt</span></div><button class="btn" disabled="" id="undo" type="button">Gå tilbage</button><button class="btn danger" id="reset" type="button">Nulstil spillet</button></div><div class="team-area"><div class="scores" id="scores"></div><button class="btn add-team" id="add-team" type="button">+ Tilføj hold</button></div><div class="board" id="board"></div><p class="footer">Alle 20 sange har forbindelse til nytår, nytårsdag, nytårsaften eller årsskiftet. Videoerne er indbygget i filen.</p></div><dialog id="modal"><div class="modalhead"><strong id="category"></strong><button class="btn" id="cancel-question" type="button">Gå tilbage</button><button class="btn" id="close" type="button">Luk</button></div><div class="question" id="question"></div><div class="media" id="media"><button type="button" class="btn" id="listen-help">Hør sangen (trøstepoint: halvdelen)</button><div class="holiday-panel" id="video"><div aria-hidden="true" class="holiday-symbol">✦</div><div>NYTÅRSQUIZ NR. 1</div><small>20 sange · 20 spørgsmål · Godt nytår!</small></div></div><div class="answer" hidden="" id="answer"></div><div class="actions"><button class="btn" id="reveal" type="button">Vis facit</button><span id="award"></span></div><p class="hint">Afspil sangen i videoen. Sangtitel og kunstner vises først under facit. Gå tilbage for at annullere spørgsmålet.</p></dialog><script>window.addEventListener('error',e=>{const b=document.querySelector('#quiz-error');b.hidden=false;b.textContent='Quizfejl: '+e.message});
+const questions=[{"category": "Nytårsdag", "value": 100, "question": "Hvilken svensk popgruppe synger den meget kendte nytårssang Happy New Year?", "answer": "ABBA – Happy New Year", "id": "0-0"}, {"category": "Nytårsdag", "value": 200, "question": "Hvilket irsk rockband, kendt for With or Without You, synger New Year’s Day?", "answer": "U2 – New Year’s Day", "id": "0-1"}, {"category": "Nytårsdag", "value": 300, "question": "Hvilken amerikansk popstjerne, kendt for Shake It Off, har lavet New Year’s Day?", "answer": "Taylor Swift – New Year’s Day", "id": "0-2"}, {"category": "Nytårsdag", "value": 400, "question": "Hvilket rockband med en forsanger ved navn Jon har indspillet New Year’s Day?", "answer": "Bon Jovi – New Year’s Day", "id": "0-3"}, {"category": "Nytårsdag", "value": 500, "question": "Hvilken britisk pigegruppe, kendt for Push the Button, har lavet sangen New Year?", "answer": "Sugababes – New Year", "id": "0-4"}, {"category": "Nytårsaften", "value": 100, "question": "Hvilken amerikansk sanger, der også er kendt for Mandy og Copacabana, har indspillet en sang om nytårsaften?", "answer": "Barry Manilow – It’s Just Another New Year’s Eve", "id": "1-0"}, {"category": "Nytårsaften", "value": 200, "question": "Hvilken amerikansk rapper med tilnavnet Dogg synger om nytårsaften?", "answer": "Snoop Dogg ft. Marty James – New Years Eve", "id": "1-1"}, {"category": "Nytårsaften", "value": 300, "question": "Hvilken dansk kunstner, som er med på Lean On, har lavet New Year’s Eve?", "answer": "MØ – New Year’s Eve", "id": "1-2"}, {"category": "Nytårsaften", "value": 400, "question": "Hvilken amerikansk sanger med en meget hæs stemme synger om nytårsaften?", "answer": "Tom Waits – New Year’s Eve", "id": "1-3"}, {"category": "Nytårsaften", "value": 500, "question": "Hvilken amerikansk film- og sangstjerne, der også sang White Christmas, optræder med en sang om at begynde det nye år på den rigtige måde?", "answer": "Bing Crosby – Let’s Start the New Year Right", "id": "1-4"}, {"category": "Nytårshilsner", "value": 100, "question": "Hvilken sangerinde, kendt for All I Want for Christmas Is You, synger nytårsklassikeren Auld Lang Syne?", "answer": "Mariah Carey – Auld Lang Syne (The New Year’s Anthem)", "id": "2-0"}, {"category": "Nytårshilsner", "value": 200, "question": "Hvilken tidligere Beatle lavede en munter sang, der ringer det gamle år ud og det nye år ind?", "answer": "George Harrison – Ding Dong, Ding Dong", "id": "2-1"}, {"category": "Nytårshilsner", "value": 300, "question": "Hvilken duo, kendt for Say Something, har lavet This Is the New Year?", "answer": "A Great Big World – This Is the New Year", "id": "2-2"}, {"category": "Nytårshilsner", "value": 400, "question": "Hvilken gruppe, kendt for Rasputin og Daddy Cool, har indspillet Auld Lang Syne?", "answer": "Boney M. – Auld Lang Syne", "id": "2-3"}, {"category": "Nytårshilsner", "value": 500, "question": "Hvilken amerikansk rapper, kendt for Thrift Shop og Can’t Hold Us, synger om at gøre tingene anderledes næste år?", "answer": "Macklemore ft. Windser – Next Year", "id": "2-4"}, {"category": "Danske nytårssange", "value": 100, "question": "Hvilken dansk sanger, kendt for Natteravn, har lavet en nytårssang?", "answer": "Rasmus Seebach – Vores År (Nytårssangen)", "id": "3-0"}, {"category": "Danske nytårssange", "value": 200, "question": "Hvilken dansk musiker, kendt for Midt om natten, synger om det gamle år?", "answer": "Kim Larsen & Kjukken – Tak for alt i det gamle år", "id": "3-1"}, {"category": "Danske nytårssange", "value": 300, "question": "Hvilken dansk nytårssalme begynder med ordene Vær velkommen?", "answer": "Brønshøj Kirkes Pigekor – Vær velkommen, Herrens år", "id": "3-2"}, {"category": "Danske nytårssange", "value": 400, "question": "Hvilken dansk komiker har lavet en sjov indspilning om en families nytårsaften?", "answer": "Jørgen Ryg – Nytårsaften hos familien Danmark", "id": "3-3"}, {"category": "Danske nytårssange", "value": 500, "question": "Hvilket dansk kor, som ofte optræder i tv, synger Sang på nytårsaften?", "answer": "DR Pigekoret – Sang på nytårsaften", "id": "3-4"}];
+const categories=["Nytårsdag", "Nytårsaften", "Nytårshilsner", "Danske nytårssange"];
+const board=document.querySelector('#board'),modal=document.querySelector('#modal'),scores=document.querySelector('#scores');
+let helpUsed=false;let used=new Set(),teams=[{name:'Hold 1',score:0},{name:'Hold 2',score:0},{name:'Hold 3',score:0}],nextTeam=4,current=null,history=[];
+const el=id=>document.getElementById(id);
+function snapshot(){history.push({used:[...used],teams:teams.map(t=>({...t})),nextTeam});if(history.length>100)history.shift()}
+function render(){board.replaceChildren();categories.forEach(c=>{const h=document.createElement('div');h.className='cat';h.textContent=c;board.append(h)});for(let r=0;r<5;r++)for(let c=0;c<4;c++){const q=questions[c*5+r],b=document.createElement('button');b.type='button';b.className='tile';b.textContent=used.has(q.id)?'✓':q.value;b.disabled=used.has(q.id);b.addEventListener('click',()=>openQuestion(q));board.append(b)}el('progress').textContent=used.size+' af 20 spørgsmål brugt';el('undo').disabled=!history.length;renderTeams()}
+function renderTeams(){scores.replaceChildren();teams.forEach((t,i)=>{const d=document.createElement('div');d.className='team';const name=document.createElement('input');name.value=t.name;name.setAttribute('aria-label','Navn på hold '+(i+1));name.addEventListener('change',()=>{t.name=name.value.trim()||'Hold '+(i+1);renderTeams()});const score=document.createElement('strong');score.textContent=t.score+' point';const remove=document.createElement('button');remove.type='button';remove.className='remove-team';remove.textContent='×';remove.title='Fjern hold';remove.disabled=teams.length<=1;remove.addEventListener('click',()=>{snapshot();teams.splice(i,1);render()});d.append(name,score,remove);scores.append(d)})}
+function openQuestion(q){document.getElementById('sound-toggle')?.remove();current=q;helpUsed=false;el('category').textContent=q.category+' · '+q.value+' point';el('question').textContent=q.question;el('answer').textContent='Svar: '+q.answer;el('answer').hidden=true;el('reveal').hidden=false;el('reveal').textContent='Vis facit (fulde point)';el('award').replaceChildren();el('video').replaceChildren();el('video').hidden=true;el('listen-help').hidden=false;el('listen-help').textContent='Hør sangen (trøstepoint: halvdelen)';modal.showModal()}
+function closeQuestion(){document.getElementById('sound-toggle')?.remove();el('video').replaceChildren();el('video').hidden=true;modal.close();current=null}
+el('listen-help').addEventListener('click',()=>{if(!current||helpUsed)return;helpUsed=true;el('video').hidden=false;renderVideo(current);el('listen-help').hidden=true;el('reveal').textContent='Vis facit (trøstepoint)';});
+el('reveal').addEventListener('click',()=>{if(!current)return;el('answer').hidden=false;el('reveal').hidden=true;const a=el('award');a.replaceChildren();const label=document.createElement('div');label.textContent=helpUsed?'Der er lyttet: vælg hold til trøstepoint.':'Uden musik: vælg hold til fulde point.';label.style.cssText='width:100%;font-weight:bold;margin-bottom:8px';a.append(label);teams.forEach((t,i)=>{const row=document.createElement('div');row.style.cssText='display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:7px 0';const name=document.createElement('strong');name.textContent=t.name;name.style.minWidth='85px';row.append(name);(helpUsed?[[current.value/2,'Trøstepoint']]:[[current.value,'Fulde point']]).forEach(([points,text])=>{const b=document.createElement('button');b.type='button';b.className='btn';b.textContent=text+' +'+points;b.addEventListener('click',()=>finish(i,points));row.append(b)});a.append(row)});const skip=document.createElement('button');skip.type='button';skip.className='btn';skip.textContent='Ingen point';skip.addEventListener('click',()=>finish(-1,0));a.append(skip)});
+function finish(i,points){if(!current)return;snapshot();used.add(current.id);if(i>=0)teams[i].score+=points;closeQuestion();render()}
+el('cancel-question').addEventListener('click',closeQuestion);el('close').addEventListener('click',closeQuestion);
+el('undo').addEventListener('click',()=>{const s=history.pop();if(!s)return;used=new Set(s.used);teams=s.teams;nextTeam=s.nextTeam;render()});
+el('reset').addEventListener('click',()=>{if(confirm('Vil du nulstille hele spillet, inklusive point?')){used.clear();teams=[{name:'Hold 1',score:0},{name:'Hold 2',score:0},{name:'Hold 3',score:0}];nextTeam=4;history=[];render()}});
+el('add-team').addEventListener('click',()=>{snapshot();teams.push({name:'Hold '+nextTeam++,score:0});render()});
+
+const videoDefaults={"0-0": "3Uo0JAUWijM", "0-1": "A9rzyX1UPcA", "0-2": "gEHCXl4J9Qo", "0-3": "eTDeQTmBu7M", "0-4": "vTlqMHfRxxM", "1-0": "pjO7p8Dg98w", "1-1": "IJ-I7S86ASQ", "1-2": "nB_EqX6RQYc", "1-3": "yt9iZgRNv_A", "1-4": "1X9gpsB0kMQ", "2-0": "Aop6YF1Xqqg", "2-1": "nj5a-gVsdSU", "2-2": "27R_goWiAAU", "2-3": "DlZRXFuh5_E", "2-4": "7_f7Ya3zAvI", "3-0": "TT3SthtH98g", "3-1": "bxQtihZ4_e8", "3-2": "qeh473Nfwps", "3-3": "-kI9bznNxY4", "3-4": "ByiYBCcwPo4"};
+function renderVideo(q){
+ const host=el('video');host.replaceChildren();host.className='video-panel';host.style.cssText='display:block;position:relative;min-height:0;padding:0;background:#071728';
+ const id=videoDefaults[q.id];
+ const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/'+id+'?rel=0&controls=1&playsinline=1&autoplay=1&mute=1&enablejsapi=1';frame.title='Musikvideo til spørgsmålet';frame.allow='accelerometer;autoplay;encrypted-media;gyroscope;picture-in-picture;web-share';frame.allowFullscreen=true;frame.style.cssText='display:block;width:100%;aspect-ratio:16/9;border:0;background:black';host.append(frame);
+ const mask=document.createElement('div');mask.className='video-mask';mask.setAttribute('aria-hidden','true');host.append(mask);
+ const sound=document.createElement('button');sound.type='button';sound.id='sound-toggle';sound.textContent='Slå lyd til';sound.setAttribute('aria-pressed','false');sound.style.cssText='display:block;margin:10px auto;padding:11px 20px;border:2px solid #e4b958;border-radius:9px;background:#163b5b;color:white;font-weight:bold;font-size:16px;cursor:pointer;position:relative;z-index:3';
+ sound.addEventListener('click',()=>{const on=sound.getAttribute('aria-pressed')!=='true';sound.setAttribute('aria-pressed',String(on));sound.textContent=on?'Slå lyd fra':'Slå lyd til';if(frame.contentWindow){frame.contentWindow.postMessage(JSON.stringify({event:'command',func:on?'unMute':'mute',args:[]}), '*');if(on)frame.contentWindow.postMessage(JSON.stringify({event:'command',func:'playVideo',args:[]}), '*');}});
+ host.after(sound);
+}
+
+render();</script></body></html>
